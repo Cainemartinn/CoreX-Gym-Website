@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="author" content="CoreX Gym">
+	<meta name="description" content="Discover CoreX Gym, explore our training facilities, membership options and fitness advice, and find the support you need to reach your goals.">
+	<meta name="keywords" content="gym, fitness, training, membership, health">
+	<title>CoreX | Home</title>
+	<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23000%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2244%22%20font-size%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-weight%3D%22bold%22%20fill%3D%22%23ff5e00%22%3EC%3C%2Ftext%3E%3C%2Fsvg%3E">
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+	<header class="site-header">
+		<p class="logo">COR<span>EX</span></p>
+		<p class="header-tagline">Fitness • Strength • Community</p>
+		<section class="accessibility-controls" aria-label="Accessibility options">
+			<button id="contrastBtn" class="accessibility-btn" type="button" aria-pressed="false">High Contrast</button>
+			<button id="increaseText" class="accessibility-btn" type="button" aria-label="Increase text size">A+</button>
+			<button id="decreaseText" class="accessibility-btn" type="button" aria-label="Decrease text size">A-</button>
+		</section>
+	</header>
+
+	<nav aria-label="Main navigation">
+		<a href="index.html" class="active" aria-current="page">Home</a>
+		<a href="facilities.html">Facilities</a>
+		<a href="openinghours.html">Opening Hours</a>
+		<a href="membership.html">Membership</a>
+		<a href="diet.html">Diet</a>
+		<a href="contact.html">Contact</a>
+	</nav>
+
+	<main id="main-content">
+		<section class="hero">
+			<h1>Welcome to <span>CoreX</span></h1>
+			<p>A modern fitness environment designed to help you train, improve and reach your goals.</p>
+			<a href="membership.html" class="hero-button">Explore Membership</a>
+		</section>
+
+		<section class="about">
+			<h2 class="visually-hidden">About CoreX section</h2>
+			<article class="about-copy">
+				<h2>About Corex</h2>
+				<p><strong>Corex</strong> is a modern gym designed to provide an accessible and comfortable environment for people with different fitness goals and experience levels.</p>
+				<p>Our facilities provide a combination of cardio equipment, strength training machines, free weights and dedicated areas for functional training.</p>
+				<p>Whether you are beginning your fitness journey or looking to maintain an established training routine, Corex provides the facilities and environment needed to support your workouts.</p>
+				<p>We believe that <em>consistent training and a positive environment</em> can help everyone make progress towards their fitness goals.</p>
+			</article>
+			<figure class="about-figure">
+				<img src="img/Functional.jpg" alt="Functional training area at CoreX Gym" title="Functional training area">
+				<figcaption>Space and equipment to support functional training.</figcaption>
+			</figure>
+		</section>
+
+		<section class="features" aria-labelledby="features-heading">
+			<h2 id="features-heading">Explore CoreX</h2>
+			<article class="feature-card">
+				<h3>Opening Hours</h3>
+				<p>Find out when your CoreX gym is open and plan your workouts around your schedule.</p>
+				<a href="openinghours.html" class="feature-link">View Opening Hours</a>
+			</article>
+			<article class="feature-card">
+				<h3>Our Facilities</h3>
+				<p>Explore the different training areas and equipment available at CoreX.</p>
+				<a href="facilities.html" class="feature-link">Explore Facilities</a>
+			</article>
+			<article class="feature-card">
+				<h3>Membership</h3>
+				<p>Learn more about CoreX membership options and find an option that suits your training needs.</p>
+				<a href="membership.html" class="feature-link">View Membership</a>
+			</article>
+		</section>
+
+		<section class="why-corex">
+			<h2 class="visually-hidden">Why choose CoreX section</h2>
+			<article>
+				<h2>Why Choose CoreX?</h2>
+				<p>CoreX focuses on creating a practical and welcoming fitness environment where members can train comfortably.</p>
+				<ul>
+					<li>Modern training equipment</li>
+					<li>Dedicated workout areas</li>
+					<li>Flexible opening hours</li>
+					<li>Facilities for different training styles</li>
+					<li>Suitable for different fitness levels</li>
+				</ul>
+			</article>
+			<aside class="training-tip">
+				<h3>Training tip</h3>
+				<p>Start with a realistic routine and build consistency before increasing the intensity of your workouts.</p>
+			</aside>
+		</section>
+
+		<section class="quick-contact" aria-labelledby="quick-contact-heading">
+			<h2 id="quick-contact-heading">Ask us a question</h2>
+			<p>Have a question about CoreX? Use this demonstration form or visit our <a href="contact.html">contact page</a>.</p>
+			<form id="contactForm">
+				<fieldset>
+					<legend>Contact details</legend>
+					<label for="visitorName">Your name</label>
+					<input id="visitorName" name="visitorName" type="text" autocomplete="name" required>
+					<label for="visitorEmail">Email address</label>
+					<input id="visitorEmail" name="visitorEmail" type="email" autocomplete="email" required>
+					<label for="visitorMessage">Your question</label>
+					<textarea id="visitorMessage" name="visitorMessage" rows="4" required></textarea>
+					<input type="submit" value="Submit message">
+				</fieldset>
+				<p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+			</form>
+		</section>
+
+		<section class="cta">
+			<h2>Start Your CoreX Journey</h2>
+			<p>Explore our facilities, check our opening hours and find the membership option that suits you.</p>
+			<a href="membership.html" class="cta-button">Explore Membership</a>
+		</section>
+	</main>
+
+	<aside id="cookieBanner" class="cookie-banner" aria-label="Cookie notice">
+		<p>This website uses essential browser storage to remember your accessibility and cookie preferences.</p>
+		<button id="acceptCookies" type="button">Accept</button>
+	</aside>
+
+	<button id="topBtn" type="button" aria-label="Back to top">↑</button>
+
+	<footer>
+
+        <p><strong>COREX</strong></p>
+
+        <p>Fitness • Strength • Community</p>
+
+        <p>
+            CoreX® and CoreX™ are brand marks.
+            Fitness &amp; wellbeing for everyone.
+        </p>
+
+        <p>
+            © 2026 CoreX Gym. All rights reserved.
+            &quot;Your fitness journey starts here.&quot;
+            Prices shown in &euro; and &pound;.
+        </p>
+
+    </footer>
+
+	<script>
+		document.addEventListener("DOMContentLoaded", function () {
+			const root = document.documentElement;
+			const sizeClasses = ["text-size-80", "text-size-90", "text-size-100", "text-size-110", "text-size-120", "text-size-130"];
+			const sizeLevels = [80, 90, 100, 110, 120, 130];
+			let sizeIndex = 2;
+
+			function applyTextSize() {
+				root.classList.remove(...sizeClasses);
+				root.classList.add("text-size-" + sizeLevels[sizeIndex]);
+			}
+
+			document.getElementById("increaseText").addEventListener("click", function () {
+				if (sizeIndex < sizeLevels.length - 1) {
+					sizeIndex += 1;
+					applyTextSize();
+				}
+			});
+
+			document.getElementById("decreaseText").addEventListener("click", function () {
+				if (sizeIndex > 0) {
+					sizeIndex -= 1;
+					applyTextSize();
+				}
+			});
+
+			const contrastButton = document.getElementById("contrastBtn");
+			contrastButton.addEventListener("click", function () {
+				const enabled = document.body.classList.toggle("high-contrast");
+				contrastButton.setAttribute("aria-pressed", String(enabled));
+			});
+
+			document.getElementById("topBtn").addEventListener("click", function () {
+				window.scrollTo({ top: 0, behavior: "smooth" });
+			});
+
+			const cookieBanner = document.getElementById("cookieBanner");
+			const acceptCookies = document.getElementById("acceptCookies");
+
+			try {
+				if (localStorage.getItem("corexCookiesAccepted") === "yes") {
+					cookieBanner.hidden = true;
+				}
+				acceptCookies.addEventListener("click", function () {
+					try {
+						localStorage.setItem("corexCookiesAccepted", "yes");
+					} catch (error) {
+						/* The banner still closes if browser storage is unavailable. */
+					}
+					cookieBanner.hidden = true;
+				});
+			} catch (error) {
+				acceptCookies.addEventListener("click", function () {
+					cookieBanner.hidden = true;
+				});
+			}
+
+			document.getElementById("contactForm").addEventListener("submit", function (event) {
+				event.preventDefault();
+				document.getElementById("formMessage").textContent = "Thank you. This demonstration form does not send email.";
+				this.reset();
+			});
+
+			applyTextSize();
+		});
+	</script>
+</body>
+</html>
