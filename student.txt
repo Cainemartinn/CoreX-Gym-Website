@@ -1,5 +1,7 @@
-Student name: your name 
-Student number: your student number
-Student class: your class
-GitHub Repository: your github repository URL
-GitHub Pages URL: your github pages URL
+Student name: Caine Martin
+Student number: 766136
+Student class: 1TC
+GitHub Repository:
+https://github.com/Cainemartinn/CoreX-Gym-Website
+GitHub Pages:
+https://cainemartinn.github.io/CoreX-Gym-Website/
